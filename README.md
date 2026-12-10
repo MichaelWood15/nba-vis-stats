@@ -5,9 +5,8 @@ A full-stack web app for looking up NBA player per-game stats by player name or 
 - **Backend:** Java 21, Spring Boot 3 (Web, Data JPA), PostgreSQL
 - **Frontend:** Next.js 14 (App Router), React 18, Axios
 
-<!-- Add a screenshot once the app is running locally:
-![Player search](docs/screenshot.png)
--->
+![Player search](docs/player-search.png)
+![Team search](docs/team-search.png)
 
 ## How it works
 
